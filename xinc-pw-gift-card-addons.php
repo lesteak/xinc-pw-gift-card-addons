@@ -111,5 +111,5 @@ function xinc_pwgc_enqueue_frontend(): void {
   if (!xinc_pwgc_is_gift_card($product) || !apply_filters('xinc_pwgc_load_frontend_css', true)) {
     return;
   }
-  wp_enqueue_style('xinc-pwgc-frontend', XINC_PWGC_URL . 'assets/css/frontend.css', [], XINC_PWGC_VERSION);
+  wp_enqueue_style('xinc-pwgc-frontend', XINC_PWGC_URL . 'assets/css/frontend.css', [], XINC_PWGC_VERSION . '.' . filemtime(XINC_PWGC_DIR . 'assets/css/frontend.css'));
 }

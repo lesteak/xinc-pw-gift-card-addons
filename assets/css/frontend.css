@@ -5,10 +5,10 @@
 .xinc-pwgc-field input[type="number"] { width: 100%; max-width: 20rem; }
 
 .xinc-pwgc-designs { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; margin-top: 6px; }
-.xinc-pwgc-design { display: flex; flex-direction: column; gap: 6px; padding: 6px; cursor: pointer; border: 1px solid rgba(0, 0, 0, .15); border-radius: 10px; }
+.xinc-pwgc-design { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 6px; cursor: pointer; border: 1px solid rgba(0, 0, 0, .15); border-radius: 10px; }
 .xinc-pwgc-design:has(.xinc-pwgc-design__input:checked) { border-color: currentColor; box-shadow: 0 0 0 2px currentColor; }
 .xinc-pwgc-design:has(.xinc-pwgc-design__input:focus-visible) { outline: 2px solid; outline-offset: 2px; }
-.xinc-pwgc-design__input { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.xinc-pwgc-design__input { position: absolute; top: 0; left: 0; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .xinc-pwgc-design__swatch { display: block; aspect-ratio: 16 / 10; border-radius: 6px; background-size: cover; background-position: center; }
 .xinc-pwgc-design__name { font-size: .875em; }
 

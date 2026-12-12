@@ -602,7 +602,7 @@ function xinc_pwgc_designs_admin_page(): void {
   }
   ?>
   <div class="wrap">
-    <h1><?php esc_html_e('Gift Cards', 'xinc-pwgc-addons'); ?></h1>
+    <h1><?php esc_html_e('Gift Card Designs', 'xinc-pwgc-addons'); ?></h1>
 
     <nav class="nav-tab-wrapper">
       <a class="nav-tab <?php echo $tab === 'designs' ? 'nav-tab-active' : ''; ?>" href="<?php echo esc_url(xinc_pwgc_designs_admin_url()); ?>"><?php esc_html_e('Designs', 'xinc-pwgc-addons'); ?></a>
